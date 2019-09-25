@@ -1,1 +1,1 @@
-# MVC og MV* í Angular
+# MVC, MV* og routing í Angular
