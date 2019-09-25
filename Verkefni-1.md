@@ -1,4 +1,4 @@
-# MVC, MV* og routing í Angular
+# MV* og routing í Angular
 
 ## MVVM
 
