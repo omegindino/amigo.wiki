@@ -17,3 +17,5 @@ View er sá hluti sem snýr að notanda, þ.e. viðmót og útlit. View tekur vi
 ViewModel kemur í staðinn fyrir `controller` í MVC. ViewModel heldur utan um klasa, eigindi og aðferðir sem tengjast sínu `view`-i. ViewModel þekkir ekki til `view`-sins en er þó tengt því og virkar svipað `model`-i. Hægt er að nálgast eigindi og aðferðir þess á beinan hátt úr `view`-inu. ViewModel getur því m.a. virkað sem eins konar brú milli `model`-s og `view`-s. Í Angular er ViewModel útfært í `.ts` skrám innan `component`-a.
 
 ## Routing
+
+Routing gerir notanda kleift að flakka milli `view`-a. Angular er með eigið client-side routing sem líkir eftir hefðbundnu routing og `navigation` í vöfrum (sem er yfirleitt server-side). Angular `Router` sér um að sýna rétt `view` miðað við þá slóð sem er slegin inn í vafrann, að sjá um að bakk- og áfram-takkarnir virki sem skyldi og uppfæra slóðina í vafranum.
