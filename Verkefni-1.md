@@ -23,6 +23,7 @@ Routing gerir notanda kleift að flakka milli `view`-a. Angular er með eigið c
 ## Firebase
 
 Firebase er third-party bakendi og er þjónusta sem að sameinar JSON-byggt NoSQL geymslu, RESTful API og Server-Sent Events (SSE) reglu innsetningu. Það býður líka upp á plugins sem að tengjast beint í mörg MV* framework.
+Það þarf að búa til ```repository``` sem að mun sjá um firebase database ```event responses``` Til þess að tengjast ```view model``` frá gagnagrunninum getur maður bætt við ```listener``` sem að hlustar á ```firebase database reference```. Svo í ```view model``` verðum við að reference-a repository-ið. Síðast inni í ```view``` verðum við að bæta við ```observer``` sem að halda öllu updated.
 
 Með Firebase Authentication getur maður leift notendum að skrá sig inn með fleiri en einni leið, meðalannars gmail og password, facebook, github eða Twitter login.
 Til að geyma gögn notar Firebase cloud firestore svo að maður þarf ekki að búa til gagnagrunn alveg frá grunni. 
