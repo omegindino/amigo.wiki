@@ -19,3 +19,10 @@ ViewModel kemur í staðinn fyrir `controller` í MVC. ViewModel heldur utan um 
 ## Routing
 
 Routing gerir notanda kleift að flakka milli `view`-a. Angular er með eigið client-side routing sem líkir eftir hefðbundnu routing og `navigation` í vöfrum (sem er yfirleitt server-side). Angular `Router` sér um að sýna rétt `view` miðað við þá slóð sem er slegin inn í vafrann, að sjá um að bakk- og áfram-takkarnir virki sem skyldi og uppfæra slóðina í vafranum.
+
+## Firebase
+
+Firebase er third-party bakendi og er þjónusta sem að sameinar JSON-byggt NoSQL geymslu, RESTful API og Server-Sent Events (SSE) reglu innsetningu. Það býður líka upp á plugins sem að tengjast beint í mörg MV* framework.
+
+Með Firebase Authentication getur maður leift notendum að skrá sig inn með fleiri en einni leið, meðalannars gmail og password, facebook, github eða Twitter login.
+Til að geyma gögn notar Firebase cloud firestore svo að maður þarf ekki að búa til gagnagrunn alveg frá grunni. 
