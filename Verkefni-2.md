@@ -1,5 +1,5 @@
-Vinnuflæðið sem við munum vinna eftir er ```Gitflow``` vinnuflæðinu.
+Vinnuflæðið sem við munum vinna eftir er `Gitflow` vinnuflæðið.
 
-![gitflow](https://miro.medium.com/max/823/1*JuVr5mROemkMYdIAgmStLg.png)
+![Skýringarmynd af Gitflow](https://miro.medium.com/max/823/1*JuVr5mROemkMYdIAgmStLg.png)
 
-Við munum fara eftir þessari mynd og vera með ```main``` branch sem að við setjum alla tilbúnu hluti á og svo vera með ```develop``` branch þar sem við búum til nýja hluti. ```Feature``` branch verða búin til þegar einhver vill prófa að bæta einhverju nýju við síðuna og ef það virkar vel verður það sett á ```develop``` branchið og mögulega endanlega á ```master``` branchinu í einhverju ```release``` version-i.
+Þessi mynd sýnir virkni Gitflow. Eitt `main` branch heldur utan um stable útgáfu appsins hverju sinni. `develop` branch-ið er uppfært þegar eiginleikar (`feature` eða `bugfix`) eru tilbúin. `feature` branch verða búin til þegar einhver vill prófa að bæta einhverju nýju við síðuna og ef það virkar vel verður það merge-að `develop` branchinu. Þegar tími er til kominn eru búin til `release` sem eru sameinuð við `master` branch-ið.
