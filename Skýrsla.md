@@ -97,7 +97,7 @@ Hægt er að prófa Amigo á slóðinni <https://amigo-c73c8.firebaseapp.com>. V
 
 ## Skjáupptaka með virkni
 
-<!-- SETJA INN VÍDEÓ -->
+[![Skjáupptaka af virkni Amigo](img/video-thumbnail.png)](https://www.youtube.com/watch?v=kmf5N-zftJc)
 
 ## Heimildir
 
