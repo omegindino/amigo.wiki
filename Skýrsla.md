@@ -75,7 +75,25 @@ Hægt er að prófa Amigo á slóðinni <https://amigo-c73c8.firebaseapp.com>. V
 
 ## Skjáskot
 
-<!-- SETJA INN SKJÁSKOT -->
+### Forsíða fyrir innskráningu
+
+![Forsíða fyrir innskráningu](img/pre-login.png)
+
+### Forsíða eftir innskráningu
+
+![Forsíða eftir innskráningu](img/front-page.png)
+
+### Hliðarvalmynd
+
+![Hliðarvalmynd](img/sidenav.png)
+
+### Prófílsíða (eigin prófíll)
+
+![Prófílsíða](img/profile-page.png)
+
+### Stillingasíða
+
+![Stillingasíða](img/settings.png)
 
 ## Skjáupptaka með virkni
 
@@ -124,6 +142,10 @@ Hugmynd var um að bjóða upp á einkaspjall milli notenda sem báðir smelltu 
 #### Nýskráning
 
 Það hefði verið eðlilegt að láta notendur sem nýskrá sig skrá upplýsingar um sig áður en þeir fengju að nota Amigo. Við ákváðum að eyða ekki tíma í það að þessu sinni þar sem það er ekki nauðsynlegt til að vefurinn virki. Þess í stað er gert ráð fyrir að notendur fari rakleiðis í stillingarnar og breyti sínum upplýsingum. Það þarf m.a. að gera til að hægt sé að para notandanum saman við aðra notendur á grundvelli áhugamála.
+
+#### Hafa samband og skilmálar
+
+Í footernum á síðunni eru tveir tenglar; Contact us og Terms of Service. *Contact us* bendir á [Twitter-reikning Amigo](https://twitter.com/AmigoOfficial1) sem Victor bjó til en *Terms of Service* bendir ekki á neitt. Við hefðum getað búið til form til að hafa samband og skilmála en þar sem það var ekki nauðsynlegur hluti af Amigo slepptum við því.
 
 ## Upplýsingar
 
