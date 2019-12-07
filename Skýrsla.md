@@ -77,6 +77,8 @@ Hægt er að prófa Amigo á slóðinni <https://amigo-c73c8.firebaseapp.com>. V
 
 ## Skjáupptaka með virkni
 
+<!-- SETJA INN VÍDEÓ -->
+
 ## Heimildir
 
 * [Angular Docs](https://angular.io/docs)
@@ -89,19 +91,37 @@ Hægt er að prófa Amigo á slóðinni <https://amigo-c73c8.firebaseapp.com>. V
 
 Fyrstu vikurnar í verkefninu fóru nær einungis í að láta okkur detta eitthvað í hug sem okkur þætti sniðugt og raunhæft að vinna að. Þegar hugmyndin að Amigo var komin þurftum við að velja framework og gerðum það með hjálp Gunnars kennara og Smára í Vefskólanum, sem heimsótti okkur í tímann. Að því loknu fórum við að huga að útfærsluatriðum, hvernig framsetningin og virknin ætti að vera í megindráttum. Þegar grunnurinn að því var kominn byrjuðum við að lesa okkur til um Angular og prófa það. Síðan byrjuðum við að vinna í verkefninu sjálfu og lærðum í raun grunnatriði Angular á meðan við vorum að því (eftir þörfum). Við byrjuðum hægt og það tók töluverðan tíma að gera allt sökum þess að við höfðum aldrei notað Angular eða í raun neitt framendaframework áður. Smám saman fór þetta þó allt að koma saman og verða að einhverri heild og að lokum tókst okkur að fá inn algjöra grunnvirkni Amigo (vantaði þó margt upp á). Það væri góður grunnur ef við ákveddum að halda áfram með verkefnið.
 
+Lokaafurðina teljum við nokkuð góða, sérstaklega í ljósi þess að við vorum að vinna með kerfi sem við höfum aldrei snert á áður og höfðum aðeins tæplega fjóra mánuði til að ákveða hvað við vildum gera, ákveða tæknina, læra á hana og framkvæma allt saman. Það er margt óklárað og sumt mætti betur fara en þó er ákveðin heildstæðni í vefnum í núverandi ástandi.
+
 ## Næstu skref
 
 ### Ókláruð virkni
 
-* friends list, að hann telur vini og birti offline og online rétt (er static á síðunni núna en var kominn með teljarann rétt)
-* Terms and Conditions
-* board síðan
-* chat virkni?
+#### Like-takkinn
+
+Eitt af grundvallaratriðum Amigo er Like-takkinn á prófílunum. Hann er það sem í raun hefði gefið Amigo notagildi. Hins vegar gafst ekki tími til að forrita virkni fyrir þennan takka. Hann hefði þurft að tengjast gagnagrunni og við hefðum þurft að halda utan um það á einhvern hátt hvaða notendum öllum notendum líkaði við. Hins vegar var önnur grunnvirkni sem skipti meira máli að klára, þar sem þessi hluti hafði í raun ekki beinlínis áhrif á neitt annað sem við gerðum, fyrir utan framsetningu prófílanna á forsíðunni.
+
+#### Vinalisti
+
+Vinalistinn var eitt af því sem byrjað var á en hann var ekki kláraður. Hann er í hliðarvalmyndinni og sýnir alla vini notandans, flokkaða eftir því hvort þeir séu inni á Amigo eða ekki (online eða offline). Hann er sýnilegur á síðunni í núverandi standi en upplýsingarnar eru harðkóðaðar og breytast ekkert milli notenda. Við náðum ekki að byrja á vinakerfinu fyrir utan þennan lista.
+
+#### Board
+
+Board-síðan var hluti af upprunalegu hugmyndinni fyrir Amigo. Þar átti að vera hægt að auglýsa verkefni og taka við umsóknum frá fólki um að taka þátt í þeim. Birkir vann að þessari síðu og var framendavirkni hennar langt komin þegar. Ekki var búið að setja upp gagnagrunnstengingu. Þegar við hnýttum síðan lausa enda í lok annar og færðum allt inn á `develop`-greinina til þess að búa til `release` urðum við að sleppa board-síðunni þar sem hún olli vandræðum þegar hún var sameinuð öllu hinu (merge conflict). Við náðum ekki að leysa það á þeim stutta tíma sem við höfðum og ákváðum því að láta hana liggja milli hluta að sinni.
+
+#### Spjall
+
+Hugmynd var um að bjóða upp á einkaspjall milli notenda sem báðir smelltu á `Like` hvor við annan. Við byrjuðum aldrei á því enda fannst okkur mikilvægara að vinna að öðrum hlutum. Til bráðabirgða hefði verið hægt að gefa notendum sem líkaði hvorn við annan aðgang að netfangi eða notandanafni á Facebook, Twitter, Instagram, Skype, Discord eða öðrum samskiptamiðlum.
 
 ### Endurbætur
 
-* bug með forsíðu og reload
-* láta notanda skrifa upplýsingar við signup
+#### Forsíða
+
+Það er galli sem við vitum af sem lýsir sér þannig að prófílarnir hlaðast aðeins inn þegar forsíðan er fyrst skoðuð (ef notandi sækir forsíðuna fyrst). Ef notandi fer af forsíðu á aðra síðu og fer síðan til baka sjást engir prófílar. Eina leiðin til að fá þá aftur á skjáinn er að endurhlaða síðunni (á forsíðunni sjálfri). Þetta vandamál kom upp á meðan við vorum að vinna að forsíðunni en var aðeins tímabundið. Það tók sig síðan upp aftur þegar allar `feature/` greinarnar sem eftir voru voru sameinaðar í lok annar.
+
+#### Nýskráning
+
+Það hefði verið eðlilegt að láta notendur sem nýskrá sig skrá upplýsingar um sig áður en þeir fengju að nota Amigo. Við ákváðum að eyða ekki tíma í það að þessu sinni þar sem það er ekki nauðsynlegt til að vefurinn virki. Þess í stað er gert ráð fyrir að notendur fari rakleiðis í stillingarnar og breyti sínum upplýsingum. Það þarf m.a. að gera til að hægt sé að para notandanum saman við aðra notendur á grundvelli áhugamála.
 
 ## Upplýsingar
 
