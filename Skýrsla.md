@@ -19,9 +19,9 @@ Til að vinna með Firestore í Angular notum við AngularFire 2 viðbótina. Þ
 
 ## Vinnuflæði, verkaskipting, verkþættir
 
-Þegar við vorum að vinna við Amigo notuðum við *Gitflow* vinnuflæðið (mynd af GitFlow í [verkefni 2](https://github.com/omegindino/amigo/wiki/Verkefni-2)).
+Amigo var unnið í samræmi við *Gitflow* vinnuflæðið. Skýringarmynd af því má finna í [verkefni 2](https://github.com/omegindino/amigo/wiki/Verkefni-2). Í stuttu máli gengur það út á að tvær greinar eru alltaf til staðar, `master` og `develop`. Báðar eiga alltaf að vera í lagi. Ef vinna á að nýjum eiginleika er búin til sérstök grein með forskeytinu `feature/`, bugfix fá forskeytið `bugfix/` o.s.frv. Þessar greinar sameinast að lokum `develop` greininni þegar þær eru tilbúnar og þegar tími er kominn á að gefa nýja útgáfu út er búin til `release/`-grein sem er síðan sameinuð við `master` greinina, en þar á alltaf að vera nýjasta stabíla útgáfa vefsins hverju sinni.
 
-Verkaskiptingin hjá okkur var ekki mjög ströng og hver af okkur tók fyrir sig verkefni sem að hann vildi vinna í og bjó til feature-branch það sem hann vann í því og endanlega mergaðist við develop branchið þegar hann var búinn að vinna í því.
+Verkaskiptingin hjá okkur var ekkert sérstaklega ströng. Hver og einn tók að sér verkefni eftir þörfum, vann í því á `feature/`-grein og sameinaði það síðan `develop`-greininni þegar vinnunni var lokið. Ef einhver átti í vandræðum með eitthvað og vildi hjálp við það kom fyrir að aðrir færu inn á þá grein og ynnu að sameiginlegri lausn, þó svo að yfirleitt hafi hver og einn haft forræði yfir sínum verkefnum þó viðkomandi kunni að hafa borið ákveðin atriði undir samstarfsfélagana.
 
 ## Sérvirkni
 
