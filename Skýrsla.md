@@ -28,6 +28,8 @@ Sérvirkni er *mjög* víðtækt hugtak og getur í raun átt við flestallt sem
 
 Hægt er að skoða hvern prófíl fyrir sig á [prófílssíðum](https://github.com/omegindino/amigo/blob/master/src/app/profile/profile.component.ts) og sé enginn prófíll valinn er hægt að nota hana til að skoða eigin prófíl.
 
+Prófílarnir byggja síðan allir á ákveðinni grind sem er skilgreind sem [interface](https://github.com/omegindino/amigo/blob/master/src/app/profile.ts) og lýsir því hvaða gögn eru í henni. Þetta auðveldar okkur að lesa gögnin úr gagnagrunninum, búa til object til að skrifa í gagnagrunninn og margt fleira.
+
 Til að þetta virki er til staðar [auðkenningarþjónusta](https://github.com/omegindino/amigo/blob/master/src/app/auth.service.ts) sem notar Firebase og heldur utan um UID þess notanda sem skráður er inn. Auk þess er að sjálfsögðu [gagnagrunnsþjónustan](https://github.com/omegindino/amigo/blob/master/src/app/database.service.ts) sem sér um að sækja prófíla og önnur gögn í gagnagrunninn, auk þess sem hún sér um uppfærslu gagna þegar notandi breytir stillingunum sínum.
 
 Svo má að sjálfsögðu ekki gleyma [stillingasíðunni](https://github.com/omegindino/amigo/blob/master/src/app/settings/settings.component.ts) en þangað setjum við inn prófílgögn notandans úr gagnagrunninum og gerum honum kleift að breyta þeim og senda aftur í gagnagrunninn. Helsta sérvirknin þar felst líklega í að breyta áhugamálastreng í áhugamálafylki, auk þess að láta formið virka.
@@ -50,9 +52,9 @@ Til að `build`-a Amigo er notuð skipunin `ng build` (`ng build --prod` fyrir `
 
 ### Deploy
 
-Til að setja það upp þarf að setja upp `firebase-tools` pakkann með `npm install -g firebase-tools`. Síðan þarf að færa `working directory` inn í `functions/` möppuna með `cd functions` og síðan keyra skipunina `firebase deploy`.
+Til að setja Amigo upp þarf að setja upp `firebase-tools` pakkann með `npm install -g firebase-tools`. Síðan þarf að færa `working directory` inn í `functions/` möppuna með `cd functions` og síðan keyra skipunina `firebase deploy`.
 
-Í okkar `production`-umhverfi heimila öryggisreglur Cloud Firestore í `users`-safninu notendum aðeins að uppfæra skjöl sem eiga ID sem passar við UID (notendaauðkenni) þeirra. Þær eru eftirfarandi:
+Í okkar `production`-umhverfi heimila öryggisreglur Cloud Firestore í `users`-safninu notendum aðeins að uppfæra skjöl sem eiga ID sem passar við UID (notendaauðkenni) þeirra. Þær eru svohljóðandi:
 
 ```js
 rules_version = '2';
@@ -71,8 +73,46 @@ service cloud.firestore {
 
 Hægt er að prófa Amigo á slóðinni <https://amigo-c73c8.firebaseapp.com>. Vefurinn krefst innskráningar með Google-reikningi og ber að nefna að það getur tekið nokkrar sekúndur fyrir prófíl að verða til hjá nýjum notendum.
 
+## Skjáskot
+
 ## Skjáupptaka með virkni
 
 ## Heimildir
 
+* [Angular Docs](https://angular.io/docs)
+* [Angular Material Components](https://material.angular.io/components/categories)
+* Internetið endilangt, mikið á StackOverflow
+
 ## Samantekt
+
+### Hvernig tókst til
+
+Fyrstu vikurnar í verkefninu fóru nær einungis í að láta okkur detta eitthvað í hug sem okkur þætti sniðugt og raunhæft að vinna að. Þegar hugmyndin að Amigo var komin þurftum við að velja framework og gerðum það með hjálp Gunnars kennara og Smára í Vefskólanum, sem heimsótti okkur í tímann. Að því loknu fórum við að huga að útfærsluatriðum, hvernig framsetningin og virknin ætti að vera í megindráttum. Þegar grunnurinn að því var kominn byrjuðum við að lesa okkur til um Angular og prófa það. Síðan byrjuðum við að vinna í verkefninu sjálfu og lærðum í raun grunnatriði Angular á meðan við vorum að því (eftir þörfum). Við byrjuðum hægt og það tók töluverðan tíma að gera allt sökum þess að við höfðum aldrei notað Angular eða í raun neitt framendaframework áður. Smám saman fór þetta þó allt að koma saman og verða að einhverri heild og að lokum tókst okkur að fá inn algjöra grunnvirkni Amigo (vantaði þó margt upp á). Það væri góður grunnur ef við ákveddum að halda áfram með verkefnið.
+
+## Næstu skref
+
+### Ókláruð virkni
+
+* friends list, að hann telur vini og birti offline og online rétt (er static á síðunni núna en var kominn með teljarann rétt)
+* Terms and Conditions
+* board síðan
+* chat virkni?
+
+### Endurbætur
+
+* bug með forsíðu og reload
+* láta notanda skrifa upplýsingar við signup
+
+## Upplýsingar
+
+### Höfundar
+
+Reynir Aron, Victor Wahid, Birkir Arndal
+
+### Áfangi og kennari
+
+VEFÞ2VÞ05DU - Gunnar Þórunnarson
+
+### Braut og skóli
+
+Tölvubraut - Tækniskólinn
