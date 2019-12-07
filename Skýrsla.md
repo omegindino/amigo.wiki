@@ -23,6 +23,8 @@ Til að vinna með Firestore í Angular notum við AngularFire 2 viðbótina. Þ
 
 ## Gagnagrunnur og gögn
 
+Öll gögn sem við vinnum með í Amigo eru geymd í Cloud Firestore (Firebase). Þegar notandi skráir sig er búin til færsla fyrir hann í safni sem heitir `users`. Sú færsla hefur ID sem samsvarar UID (notendauðkenni) notandans og inniheldur UID, nafn og slóð að prófílmynd (allt strengir). Síðan er ætlast til að notendur bæti við þessi gögn aldri (tölu), lýsingu (streng), staðsetningu (streng) og áhugamálum (fylki strengja). Það er allt gert í gegn um `Settings`-síðuna en þar er einnig hægt að breyta nafni og prófílmynd. Áhugamál eru tekin inn sem strengur með kommu og bili (`, `) milli áhugamála og er þeim streng skipt upp í fylki strengja áður en þau eru send til Firebase.
+
 ## Stillingar og leiðbeiningar
 
 ### Stillingar
