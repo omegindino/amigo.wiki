@@ -19,7 +19,19 @@ Til að vinna með Firestore í Angular notum við AngularFire 2 viðbótina. Þ
 
 ## Vinnuflæði, verkaskipting, verkþættir
 
+Þegar við vorum að vinna við Amigo notuðum við *Gitflow* vinnuflæðið (mynd af GitFlow í [verkefni 2](https://github.com/omegindino/amigo/wiki/Verkefni-2)).
+
+Verkaskiptingin hjá okkur var ekki mjög ströng og hver af okkur tók fyrir sig verkefni sem að hann vildi vinna í og bjó til feature-branch það sem hann vann í því og endanlega mergaðist við develop branchið þegar hann var búinn að vinna í því.
+
 ## Sérvirkni
+
+Sérvirkni er *mjög* víðtækt hugtak og getur í raun átt við flestallt sem við gerðum. Sem dæmi mætti þó til dæmis nefna [vinalistann](https://github.com/omegindino/amigo/blob/master/src/app/app.component.ts) í hliðarvalmyndinni (sem var ekki fullkláraður sökum tímaskorts) og alla [vinnslu með prófíla](https://github.com/omegindino/amigo/blob/master/src/app/home/home.component.ts). Prófílar eru sóttir í Cloud Firestore gagnagrunninn. Síðan er farið í gegn um alla prófílana og þeir sem innihalda einhver sameiginleg áhugamál með prófíl notandans sjálfs eru settir í fylki. Þeir eru síðan settir fram á forsíðunni með `Like` og `Next` tökkum.
+
+Hægt er að skoða hvern prófíl fyrir sig á [prófílssíðum](https://github.com/omegindino/amigo/blob/master/src/app/profile/profile.component.ts) og sé enginn prófíll valinn er hægt að nota hana til að skoða eigin prófíl.
+
+Til að þetta virki er til staðar [auðkenningarþjónusta](https://github.com/omegindino/amigo/blob/master/src/app/auth.service.ts) sem notar Firebase og heldur utan um UID þess notanda sem skráður er inn. Auk þess er að sjálfsögðu [gagnagrunnsþjónustan](https://github.com/omegindino/amigo/blob/master/src/app/database.service.ts) sem sér um að sækja prófíla og önnur gögn í gagnagrunninn, auk þess sem hún sér um uppfærslu gagna þegar notandi breytir stillingunum sínum.
+
+Svo má að sjálfsögðu ekki gleyma [stillingasíðunni](https://github.com/omegindino/amigo/blob/master/src/app/settings/settings.component.ts) en þangað setjum við inn prófílgögn notandans úr gagnagrunninum og gerum honum kleift að breyta þeim og senda aftur í gagnagrunninn. Helsta sérvirknin þar felst líklega í að breyta áhugamálastreng í áhugamálafylki, auk þess að láta formið virka.
 
 ## Gagnagrunnur og gögn
 
