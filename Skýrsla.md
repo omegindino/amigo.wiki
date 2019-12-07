@@ -2,12 +2,11 @@
 
 ## Verkefnalýsing og virkni
 
-Hugmyndin bakvið Amigo er sú að notendur eiga að geta kynnst vinum eða samstarfsaðilum í gegnum síðuna. Á aðalsíðunni er birt profile-spjöld hjá því fólki sem að hafa lík áhugamál og þú hefur valkost um að gera annaðhvort *like* eða *next* á manneskjuna sem var verið að sýna. *like* takkin myndi þá virka þannig að ef að notandinn sem að þú ýttir á *like* við ýtti líka á *like* við þínu profile-i mynduð þið getað sent hvor öðrum skilaboð og kynnst betur.
+Hugmyndin á bak við Amigo er sú að notendur eigi að geta kynnst vinum eða samstarfsaðilum með sameiginleg áhugamál. Á forsíðunni eru birtir prófílar fólks sem á áhugamál sem samsvara manns eigin áhugamálum. Notendur hafa val um að smella annað hvort á `Like` eða `Next` á hverjum prófíl. `Like`-takkinn hefði þá virkni að ef báðir aðilar smelltu á `Like` hjá hvorum öðrum gætu þeir sent hvorum öðrum skilaboð og kynnst betur. Hugmyndin er innblásin af Tinder og svipuðum forritum.
 
-Ef þú varst að leita að einhverju fólki til að hjálpa þér með verkefni eða einhverskonar samstarfsaðila var hægt að fara inn á *board* síðuna og birta auglýsingu um það sem þú varst að
-leita að. Aðrir notendur gætu þá séð hvað þú birtir og gátu þá sent beiðni um að vera með í verkefninu sem að þú gætir annaðhvort samþykkt eða ekki.
+Einnig höfðum við í huga að hafa eiginleika sem kallast `Board` þar sem fólk gæti auglýst eftir fólki í ákveðin verkefni. Allir aðrir notendur Amigo gætu séð þessar auglýsingar og sent beiðni um að taka þátt í verkefninu, sem sá sem auglýsti gæti samþykkt eða hafnað.
 
-Það er hægt að stilla áhugamálin þín inni í stillingunum ef þú vildir bæta einhverju við eða fjarlægja. Það er líka hægt að breyta um notendamynd og allar upplýsingar um þig sem að munu birtast öðrum notendum. Hugmyndin var sú að hægt væri að forgangsraða áhugamálum þínum í stillingunum og það myndi hafa áhrif á það hvð Amigo myndi vera helst að leita að þegar það var að reyna að finna fólk sem að hefði lík áhugamál.
+Á stillingarsíðu er hægt að setja inn áhugamál sem eru notuð til að bera notandann saman við aðra notendur og sýna honum prófíla fólks sem eiga eitthvað sameiginlegt. Einnig er hægt að stilla grunnupplýsingar sem birtast öðrum notendum; prófílmynd, nafn, aldur, lýsingu og staðsetningu. Okkur datt einnig í hug að bjóða upp á að forgangsraða áhugamálum svo ákveðin áhugamál gætu haft meira vægi í samanburðinum.
 
 ## Vefkerfi (stack)
 
