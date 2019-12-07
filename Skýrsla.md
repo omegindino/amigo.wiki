@@ -75,6 +75,8 @@ Hægt er að prófa Amigo á slóðinni <https://amigo-c73c8.firebaseapp.com>. V
 
 ## Skjáskot
 
+<!-- SETJA INN SKJÁSKOT -->
+
 ## Skjáupptaka með virkni
 
 <!-- SETJA INN VÍDEÓ -->
